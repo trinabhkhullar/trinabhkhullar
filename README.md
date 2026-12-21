@@ -1,6 +1,6 @@
 # Trinabh Khullar
 
-MBA Applied Finance student at Chitkara Business School. I use Excel and Python to check financial calculations and evaluate AI-generated answers.
+MBA Finance student at Chitkara Business School. I use Excel and Python to check financial calculations and evaluate AI-generated answers.
 
 ## Applied Finance AI Lab
 
